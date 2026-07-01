@@ -1,0 +1,6 @@
+{
+  "name": "Fiscal Flow",
+  "description": "A highly polished, keyboard-accessible accounting dashboard and program with invoice creation, categorized expense logging, cash flow charts, payroll calculators, and real-time tax estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
